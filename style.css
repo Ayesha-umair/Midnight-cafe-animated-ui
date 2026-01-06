@@ -1,0 +1,143 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#0a0a0f;
+  color:#fff;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+
+.container{
+  width:90%;
+  max-width:1100px;
+  padding:50px;
+  background:#111118;
+  border-radius:20px;
+  box-shadow:0 0 40px #000;
+  animation:bgGlow 6s infinite;
+}
+
+
+h1{
+  text-align:center;
+  font-size:3.2rem;
+  letter-spacing:4px;
+  margin-bottom:10px;
+  animation:textGlow 3s infinite;
+}
+
+.subtitle{
+  text-align:center;
+  margin-bottom:60px;
+  letter-spacing:3px;
+  animation:letterMove 4s infinite;
+}
+
+
+.cards{
+  position:relative;
+  height:300px;
+}
+
+.card{
+  width:300px;
+  height:260px;
+  background:#1a1a25;
+  border-radius:18px;
+  padding:20px;
+  position:absolute;
+  border:1px solid #333;
+  box-shadow:0 0 25px #000;
+  animation:cardGlow 4s infinite;
+}
+
+
+.espresso{ left:0; top:20px; z-index:1; }
+.cappuccino{ left:360px; top:0; z-index:2; }
+.matcha{ left:720px; top:20px; z-index:3; }
+
+.card h3{
+  text-align:center;
+  margin-bottom:10px;
+}
+
+
+.img-stack{
+  position:relative;
+  width:100%;
+  height:180px;
+}
+
+
+.img{
+  width:70px;
+  height:70px;
+  background-size:cover;
+  background-position:center;
+  position:absolute;
+  border-radius:10px;
+  border:1px solid #444;
+  box-shadow:0 0 15px #000;
+  animation:imgGlow 3s infinite;
+}
+
+
+
+.e1{ top:0; left:0; z-index:1; background-image:url("./image/exp1.jpg");}
+.e2{ top:20px; left:60px; z-index:2; background-image:url("./image/epx2.jpg");}
+.e3{ top:60px; left:20px; z-index:3; background-image:url("./image/exp3.jpg");}
+.e4{ top:40px; left:100px; z-index:4; background-image:url("./image/epx4.jpg");}
+.e5{ top:90px; left:60px; z-index:5; background-image:url("./image/epx5.png");}
+
+
+.c1{ top:0; left:20px; z-index:1; background-image:url("./image/cappa1.jpg");}
+.c2{ top:30px; left:80px; z-index:2; background-image:url("./image/cappa2.jpg");}
+.c3{ top:70px; left:40px; z-index:3; background-image:url("./image/cappa3.jpg");}
+.c4{ top:50px; left:120px; z-index:4; background-image:url("./image/cappa\ 4.jpg");}
+.c5{ top:100px; left:80px; z-index:5; background-image:url("./image/cappa\ 5.jpg");}
+
+.m1{ top:0; left:10px; z-index:1; background-image:url("./image/mat1.jpg");}
+.m2{ top:30px; left:70px; z-index:2; background-image:url("./image/mat2.jpg");}
+.m3{ top:60px; left:30px; z-index:3; background-image:url("./image/mat3.jpg");}
+.m4{ top:40px; left:110px; z-index:4; background-image:url("./image/mat4.jpg");}
+.m5{ top:100px; left:70px; z-index:5; background-image:url("./image/mat5.jpg");}
+
+
+
+@keyframes bgGlow{
+  0%{ box-shadow:0 0 20px #000; }
+  50%{ box-shadow:0 0 50px #3a2cff; }
+  100%{ box-shadow:0 0 20px #000; }
+}
+
+@keyframes textGlow{
+  0%{ color:#fff; }
+  50%{ color:#a79bff; }
+  100%{ color:#fff; }
+}
+
+@keyframes letterMove{
+  0%{ letter-spacing:2px; }
+  50%{ letter-spacing:6px; }
+  100%{ letter-spacing:2px; }
+}
+
+@keyframes cardGlow{
+  0%{ box-shadow:0 0 15px #000; }
+  50%{ box-shadow:0 0 40px #8a7bff; }
+  100%{ box-shadow:0 0 15px #000; }
+}
+
+@keyframes imgGlow{
+  0%{ box-shadow:0 0 10px #000; }
+  50%{ box-shadow:0 0 25px #6b4eff; }
+  100%{ box-shadow:0 0 10px #000; }
+}
